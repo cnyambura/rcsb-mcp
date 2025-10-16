@@ -1,0 +1,12 @@
+[project]
+name = "rcsb-api"
+version = "0.1.0"
+description = "RCSB REST API tools available through the Model Context Protocol (MCP)"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.0",
+    "fastmcp>=2.12.4",
+    "mcp>=1.16.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+]
